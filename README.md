@@ -4,27 +4,38 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Website](https://img.shields.io/badge/Website-freecropper.com-blue)](https://freecropper.com)
-[![Made with](https://img.shields.io/badge/Made%20with-JavaScript-yellow)](https://javascript.com)
+[![GitHub Stars](https://img.shields.io/github/stars/Hollandchirs/videocroppro--backup-)](https://github.com/Hollandchirs/videocroppro--backup-)
+![Stars](https://img.shields.io/badge/Made%20with-JavaScript-yellow)
+![Open Source](https://img.shields.io/badge/Open%20Source-Yes-green)
 
 ## ✨ Features
 
 - 🆓 **100% Free** - No hidden fees, no credit card required
 - 🚫 **No Watermark** - Export clean videos without branding
 - 👤 **No Sign-up** - Just open and use, no account needed
-- 🔒 **Privacy First** - Videos never leave your device (client-side processing)
-- 🤖 **AI Face Detection** - MediaPipe-powered face tracking keeps subjects centered
+- 🔒 **Privacy First** - Videos processed locally in browser
+- 🤖 **AI Face Detection** - MediaPipe-powered keeps subjects centered
 - 📱 **All Platforms** - TikTok, Instagram Reels, YouTube Shorts, LinkedIn, Twitter
 - ⚡ **Fast Processing** - Client-side FFmpeg.wasm, no server uploads
 - 🖥️ **Browser-Based** - Works on Chrome, Safari, Firefox, Edge
 
 ## 🚀 Quick Start
 
-Visit **[freecropper.com](https://freecropper.com)**
+**Use the web app:** [freecropper.com](https://freecropper.com)
 
-1. Upload your video (MP4, MOV, WebM up to 2GB)
-2. Select target platform (TikTok, Reels, Shorts, etc.)
-3. AI automatically detects faces and centers the frame
-4. Download your cropped video - no watermark!
+Or run locally:
+
+```bash
+# Clone the source code
+git clone https://github.com/Hollandchirs/videocroppro--backup-.git
+cd videocroppro--backup-
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+```
 
 ## 📱 Supported Platforms
 
@@ -39,10 +50,10 @@ Visit **[freecropper.com](https://freecropper.com)**
 
 ## 🔧 Tech Stack
 
-- **Frontend**: Vanilla JavaScript, HTML5, CSS3
+- **Frontend**: Next.js, TypeScript, Tailwind CSS
 - **AI**: Google MediaPipe Face Detection
 - **Video Processing**: FFmpeg.wasm (client-side)
-- **Hosting**: Cloudflare Pages
+- **Deployment**: Vercel, Railway
 
 ## 📖 Use Cases
 
@@ -52,28 +63,25 @@ Visit **[freecropper.com](https://freecropper.com)**
 - [Landscape to Vertical conversion](https://freecropper.com/landscape-to-vertical)
 - [Auto face detection cropping](https://freecropper.com/auto-crop-face-detection)
 - [No watermark video cropper](https://freecropper.com/video-cropper-no-watermark)
-- [No signup required](https://freecropper.com/video-cropper-no-signup)
 
-## ⚡ Alternatives
+## ⭐ Support
 
-- [FreeCropper vs Kapwing](https://freecropper.com/vs/kapwing)
-- [FreeCropper vs Veed](https://freecropper.com/vs/veed)
-- [FreeCropper vs Clideo](https://freecropper.com/vs/clideo)
+If you find this useful, please:
 
-## 🔗 Links
-
-- 🌐 **Website**: [https://freecropper.com](https://freecropper.com)
-- 🐦 **Twitter**: [@x_holland](https://x.com/x_holland)
-- 📂 **Source Code**: [GitHub](https://github.com/Hollandchirs/freecropper)
+- ⭐ Star the [GitHub repo](https://github.com/Hollandchirs/videocroppro--backup-)
+- 🐦 Follow us on Twitter [@x_holland](https://x.com/x_holland)
+- 📢 Share with your friends!
 
 ## 📄 License
 
-MIT License - feel free to use this project for learning or inspiration!
+MIT License - feel free to use, modify, and distribute!
 
 ---
 
 Made with ❤️ for content creators
 
-## ⚠️ Disclaimer
+## 🔗 Links
 
-This is an open-source project for demonstration purposes. The website at freecropper.com may have different implementations.
+- 🌐 **Website**: [https://freecropper.com](https://freecropper.com)
+- 💻 **Source Code**: [GitHub](https://github.com/Hollandchirs/videocroppro--backup-)
+- 🐦 **Twitter**: [@x_holland](https://x.com/x_holland)
